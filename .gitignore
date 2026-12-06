@@ -1,0 +1,5 @@
+*.bak
+*.tmp
+*.err
+*.log
+.vscode/

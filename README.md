@@ -5,7 +5,7 @@ Roblox Rivals FPS hub.
 **Loadstring:**
 
 ```lua
-loadstring(game:HttpGet("https://raw.githubusercontent.com/mynewcharacter-chill/evergreen-rivals/main/rivals.lua"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/mynewcharacter-chill/evergreen-rivals/refs/heads/main/rivals.lua?cb=" .. tostring(tick())))()
 ```
 
 Open the menu with **Right Ctrl**. Default panic key is **F11**.

@@ -5,6 +5,13 @@ Roblox Rivals FPS hub.
 **Loadstring:**
 
 ```lua
+loadstring(game:HttpGet("https://raw.githubusercontent.com/mynewcharacter-chill/evergreen-rivals/main/rivals.lua"))()
+```
+
+If a fresh release still looks old, GitHub's raw CDN can serve the previous
+copy for a few minutes. Add a cache-buster or load a pinned commit:
+
+```lua
 local repo = "mynewcharacter-chill/evergreen-rivals"
 local ref = "refs/heads/main"
 pcall(function()
@@ -15,10 +22,21 @@ end)
 loadstring(game:HttpGet("https://raw.githubusercontent.com/" .. repo .. "/" .. ref .. "/rivals.lua"))()
 ```
 
-The loader asks GitHub for the current commit first, then loads that exact
-revision. A fresh push is live immediately instead of waiting for the raw CDN.
-
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
+
+## Compatibility (v1.7.0)
+
+- Re-executing shuts the previous run down first, so hooks, loops and Drawing
+  objects no longer stack up and cause lag or conflicts.
+- Hooks and weapon view-model overrides are error-isolated, so a game update
+  can't break equip or shooting.
+- Fly, noclip, freecam, lighting and particles restore themselves when you
+  close the hub or re-execute.
+- Dash survives the game consuming its key (`gameProcessedEvent`), and backstab
+  auto-equips a melee from your Backpack and primes the item modules, so the
+  first use works without a manual weapon interaction.
+- The executor name/version prints on load (`[Rivals] executor: ...`) to make
+  compatibility reports easier.
 
 ## Features
 

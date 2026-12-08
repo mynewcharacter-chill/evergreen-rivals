@@ -9,8 +9,8 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/mynewcharacter-chill/
 ```
 
 Tactical overlay with aimbot, silent aim, magic bullet, backtrack, ESP, chams,
-skin unlocker, backstab, fly, noclip, spectate, panic key, 3-slot config
-profiles, and a theme/UI-scale system.
+skin unlocker, backstab, server-position evasion, fly, noclip, spectate, panic
+key, 3-slot config profiles, and a theme/UI-scale system.
 
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
 

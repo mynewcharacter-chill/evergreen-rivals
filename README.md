@@ -5,8 +5,18 @@ Roblox Rivals FPS hub.
 **Loadstring:**
 
 ```lua
-loadstring(game:HttpGet("https://raw.githubusercontent.com/mynewcharacter-chill/evergreen-rivals/refs/heads/main/rivals.lua?cb=" .. tostring(tick())))()
+local repo = "mynewcharacter-chill/evergreen-rivals"
+local ref = "refs/heads/main"
+pcall(function()
+    local data = game:GetService("HttpService"):JSONDecode(
+        game:HttpGet("https://api.github.com/repos/" .. repo .. "/commits/main"))
+    if type(data) == "table" and type(data.sha) == "string" then ref = data.sha end
+end)
+loadstring(game:HttpGet("https://raw.githubusercontent.com/" .. repo .. "/" .. ref .. "/rivals.lua"))()
 ```
+
+The loader asks GitHub for the current commit first, then loads that exact
+revision. A fresh push is live immediately instead of waiting for the raw CDN.
 
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
 

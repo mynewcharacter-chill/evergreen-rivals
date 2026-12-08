@@ -8,11 +8,44 @@ Roblox Rivals FPS hub.
 loadstring(game:HttpGet("https://raw.githubusercontent.com/mynewcharacter-chill/evergreen-rivals/main/rivals.lua"))()
 ```
 
-Tactical overlay with aimbot, silent aim, magic bullet, backtrack, ESP, chams,
-skin unlocker, backstab, server-position evasion, fly, noclip, spectate, panic
-key, 3-slot config profiles, and a theme/UI-scale system.
-
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
+
+## Features
+
+- **AIM** — aimbot, prediction, silent aim, backtrack, magic bullet, trigger
+  bot, no recoil, hit marker, kill say.
+- **ESP** — boxes, names, distance, health, skeleton, tracers, chams, weapon
+  ESP, head dots, off-screen arrows, crosshair.
+- **ITEMS** — rapid fire, infinite ammo, no reload, auto sprint, backstab,
+  skin unlocker.
+- **MOVE** — fly, infinite jump, bhop, noclip, dash, spin bot, click TP,
+  save/teleport.
+- **SPOOF** — anti-aim, server-position evasion, fake lag, hitbox shrink,
+  self-invisible, name/AFK spoof, silent walk, fake chat and killfeed.
+- **MISC** — notifications, third person, camera FOV, zoom, spectate,
+  anti-flashbang, anti camera shake, Legit Mode, HUD list, 3-slot config
+  profiles, theme and UI scale.
+- **EFFECTS** — snow, rain, lightning, embers, fog, bloom, sun rays, night
+  vision, color correction, vignette.
+
+## Notifications
+
+**MISC → Notifications** is the master switch for every hub toast. Inside it:
+
+- **Hit confirm** — `hit <name> -<damage>` when your damage lands (per-target
+  cooldown, default 0.75 s).
+- **Kill confirm** — `killed <name>` on your kills.
+- **Hit cooldown** — how often one target can produce a hit toast.
+
+Turning the master off keeps the hub silent but still prints to the executor
+console.
+
+## Evasion
+
+**SPOOF → Evasion** keeps the position replicated to the server away from your
+real one, so enemies and raycasts aim at empty space. It hides position; it
+does not reduce damage. It pauses for 0.5 s around your own shots and during
+backstab, because your hits are validated from the server position too.
 
 ## Script source
 

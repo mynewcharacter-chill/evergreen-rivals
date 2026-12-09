@@ -28,7 +28,12 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/" .. repo .. "/" .. r
 
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
 
-## Compatibility (v1.7.57)
+## Compatibility (v1.7.58)
+
+- v1.7.58: Through-wall curve shots apply to every target with aligned
+  teleport/encode origins and replication settle waits; Backstab
+  Return-after fixed under evasion.
+- v1.7.57: Remembered login — the worker logs HWID + key length on login
 
 - v1.7.57: Remembered login — the worker logs HWID + key length on login
   and issues a session; the stub resumes without prompting until it

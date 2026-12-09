@@ -24,8 +24,12 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/" .. repo .. "/" .. r
 
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
 
-## Compatibility (v1.7.3)
+## Compatibility (v1.7.4)
 
+- v1.7.4 is a safe-mode build: it installs no global hooks and disables the
+  skin/AC bypass path entirely. This stops the loading-screen
+  `ScriptContext.Error` re-entry / `C stack overflow` loop. Gameplay features
+  are unaffected.
 - v1.7.3 removes the loading-screen function hook that caused
   `ScriptContext.Error` re-entry loops and nonstop `C stack overflow` spam.
 - v1.7.2 stops the cosmetic, player-data and view-model hooks from stacking on

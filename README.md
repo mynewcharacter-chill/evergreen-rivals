@@ -24,7 +24,13 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/" .. repo .. "/" .. r
 
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
 
-## Compatibility (v1.7.27)
+## Compatibility (v1.7.28)
+
+- v1.7.28: Ragebot auto-fires whenever a same-match enemy is in range (no
+  aim key required); the match-end lock-on is prevented by an
+  EnvironmentID gate instead. Aimbot targeting gets the same env gate,
+  and target-part fallbacks (Head → HitboxHead → HumanoidRootPart).
+- v1.7.27: Anti-Katana rebuilt on the reference deflect detection (katana
 
 - v1.7.27: Anti-Katana rebuilt on the reference deflect detection (katana
   attack/deflect cooldown windows + odd deflect hash), applied at targeting

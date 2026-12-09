@@ -24,7 +24,17 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/" .. repo .. "/" .. r
 
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
 
-## Compatibility (v1.7.16)
+## Compatibility (v1.7.17)
+
+- v1.7.17: backstab and dash now work with Evasion on. Evasion publishes its
+  last real CFrame; backstab searches from it during the fake-CFrame window
+  and only auto-equips a melee (from backpack, even with a gun out) once a
+  target is in range. Dash/click-TP start from the real position and move
+  evasion's restore point to the landing spot with a 0.25 s pause —
+  evasion's fake-position protection is otherwise unchanged. Skin init is
+  hardened with guarded requires and per-entry saved-config isolation, and
+  the hit-marker sound asset id (a non-audio asset) is fixed.
+- v1.7.16 fixes a scoping bug in the skin engine: `COS.ready` was set on a
 
 - v1.7.16 fixes a scoping bug in the skin engine: `COS.ready` was set on a
   nil global after init (console error `attempt to index nil with 'ready'`),

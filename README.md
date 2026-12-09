@@ -28,7 +28,11 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/" .. repo .. "/" .. r
 
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
 
-## Compatibility (v1.7.61)
+## Compatibility (v1.7.62)
+
+- v1.7.62: Stretch scale matrix re-applied on RenderStepped (with
+  already-scaled guard) so camera-controller overwrites can't cancel it.
+- v1.7.61: Stretch Resolution rebuilt with the KiciaHook scale-matrix
 
 - v1.7.61: Stretch Resolution rebuilt with the KiciaHook scale-matrix
   method (true anisotropic stretch, X:Y aspects, no bars/FOV change).

@@ -24,7 +24,14 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/" .. repo .. "/" .. r
 
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
 
-## Compatibility (v1.7.33)
+## Compatibility (v1.7.34)
+
+- v1.7.34: fourth interface choice **Vape** — compact floating frame,
+  slim header, top section tabs, single-column module cards, forced green
+  accent, modeled on the real Vape V4 ClickGUI source (400×240 frame,
+  40px header, section tabs). Pick it in the chooser or MISC → Interface.
+  Also fixes a dangling Updates bullet that could abort loading.
+- v1.7.33: interface switching defined early in load so MISC → Interface
 
 - v1.7.33: interface switching defined early in load so MISC → Interface
   rows always work; fallback saves the choice and applies on next execute.

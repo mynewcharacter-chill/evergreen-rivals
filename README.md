@@ -24,7 +24,14 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/" .. repo .. "/" .. r
 
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
 
-## Compatibility (v1.7.15)
+## Compatibility (v1.7.16)
+
+- v1.7.16 fixes a scoping bug in the skin engine: `COS.ready` was set on a
+  nil global after init (console error `attempt to index nil with 'ready'`),
+  so the ready flag never became true. Weapon lists now also merge
+  ViewModelName candidates and ItemLibrary entries, and BROWSE errors are
+  shown as a toast instead of swallowed.
+- v1.7.15 fixes skin-built view-models that lacked Animations info (gun
 
 - v1.7.15 fixes skin-built view-models that lacked Animations info (gun
   errored with `index nil with 'Length'` on every reload/shoot). Rebuilt

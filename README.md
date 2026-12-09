@@ -24,8 +24,12 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/" .. repo .. "/" .. r
 
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
 
-## Compatibility (v1.7.7)
+## Compatibility (v1.7.8)
 
+- v1.7.8 is a hotfix for v1.7.7: the added counter/rage locals pushed the
+  chunk over the executor Luau 200-local-register limit (`Out of local
+  registers when trying to allocate vigFrame`), so the hub failed to load.
+  Those blocks are now scoped into their own functions. No feature changes.
 - v1.7.7 adds the rage feature set (24 new toggles) plus two built-in presets
   in **MISC → Config**: **FULL RAGE** and **LEGIT**. FULL RAGE enables magic
   aim at 100%, no-spread, fast shoot/reload/equip, instant scope, bullet

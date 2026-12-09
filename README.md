@@ -28,7 +28,11 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/" .. repo .. "/" .. r
 
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
 
-## Compatibility (v1.7.60)
+## Compatibility (v1.7.61)
+
+- v1.7.61: Stretch Resolution rebuilt with the KiciaHook scale-matrix
+  method (true anisotropic stretch, X:Y aspects, no bars/FOV change).
+- v1.7.60: Stretch Resolution (MISC) — aspect-based FOV compensation
 
 - v1.7.60: Stretch Resolution (MISC) — aspect-based FOV compensation
   (4:3/16:10/3:2/5:4/16:9), no black bars, composes with Camera FOV/Zoom.

@@ -28,7 +28,12 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/" .. repo .. "/" .. r
 
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
 
-## Compatibility (v1.7.64)
+## Compatibility (v1.7.65)
+
+- v1.7.65: Anti-Katana rebuilt KiciaHook-style — timed deflect detection
+  shapes shots from a side-below origin outside the deflect cone
+  (DeflectBlockDot −0.7137) with matched body teleport.
+- v1.7.64: Anti-Katana rework — deflect timer read from Inner/item/Data/Get,
 
 - v1.7.64: Anti-Katana rework — deflect timer read from Inner/item/Data/Get,
   katana detection via weapon name incl. Tool fallback, heuristic range

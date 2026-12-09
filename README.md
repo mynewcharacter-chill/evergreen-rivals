@@ -24,7 +24,11 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/" .. repo .. "/" .. r
 
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
 
-## Compatibility (v1.7.51)
+## Compatibility (v1.7.52)
+
+- v1.7.52: User counter ids derived from the account (hashed), so repeat
+  opens count once; owner exclusion removed from the worker.
+- v1.7.51: Fixed Reports nav button being covered by the sidebar status
 
 - v1.7.51: Fixed Reports nav button being covered by the sidebar status
   card (compact nav buttons, more list room).

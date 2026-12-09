@@ -24,7 +24,15 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/" .. repo .. "/" .. r
 
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
 
-## Compatibility (v1.7.26)
+## Compatibility (v1.7.27)
+
+- v1.7.27: Anti-Katana rebuilt on the reference deflect detection (katana
+  attack/deflect cooldown windows + odd deflect hash), applied at targeting
+  level across aimbot, silent, magic, ragebot and trigger. Weapons katana
+  cannot deflect (Slingshot, Bow, Exogun, Spray, Flamethrower, Grenade
+  Launcher, RPG, Crossbow, Daggers) are exempt; name/facing/range heuristic
+  remains as fallback.
+- v1.7.26: Aimbot now writes through the game's own CameraController
 
 - v1.7.26: Aimbot now writes through the game's own CameraController
   rotation (`SetRotation`) when available — the reference method — instead

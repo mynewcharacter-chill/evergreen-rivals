@@ -24,7 +24,15 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/" .. repo .. "/" .. r
 
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
 
-## Compatibility (v1.7.12)
+## Compatibility (v1.7.13)
+
+- v1.7.13 rebuilds aimbot smoothing: a wider response curve (slider 0 is
+  snappy, 0.9 is a slow drag, presets retuned to match), lag compensation so
+  the crosshair leads strafing targets instead of trailing them, a deadzone
+  against micro-jitter, turn-rate caps scaled by responsiveness, a stickier
+  0.25 s target lock that drops dead targets immediately, and slow legit
+  wander instead of the old high-frequency jitter buzz.
+- v1.7.12: SKINS gets a proper **weapon browser** — tap **BROWSE** in Active
 
 - v1.7.12: SKINS gets a proper **weapon browser** — tap **BROWSE** in Active
   loadout, scroll/search every weapon, tap one, and customize it without

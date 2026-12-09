@@ -24,7 +24,15 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/" .. repo .. "/" .. r
 
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
 
-## Compatibility (v1.7.36)
+## Compatibility (v1.7.37)
+
+- v1.7.37: Vape is now the only interface (chooser and MISC switch rows
+  removed; saved choices are ignored). Duplicate features removed after a
+  full audit: Auto Fire, Rapid Fire, Anti-Aim, Spin Bot, and No Recoil
+  camera-freeze (covered by Ragebot/Trigger, Fast Shoot, Server Angle,
+  Server Angle Spin, and Rage Recoil respectively). Magic Bullet kept.
+  ITEMS regrouped: Auto Sprint and Backstab moved into Rage Utility.
+- v1.7.36: Vape interface rebuilt from the VapeV3 source layout —
 
 - v1.7.36: Vape interface rebuilt from the VapeV3 source layout —
   transparent shell, two floating panels (EVERGREEN categories + module

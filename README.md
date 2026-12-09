@@ -24,15 +24,24 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/" .. repo .. "/" .. r
 
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
 
-## Compatibility (v1.7.5)
+## Compatibility (v1.7.6)
 
-- v1.7.5 restores a working skin changer without global hooks. Pick a weapon,
-  open **ITEMS → Skin Changer**, and choose a skin. The hub rebuilds only your
-  own weapon view-model locally, so the skin is visible to you and is not sent
-  to the server or other players. The last picked skin is saved per weapon.
-- v1.7.5 still installs no global `setmetatable` or `__namecall` hooks, so the
-  loading-screen `ScriptContext.Error` re-entry / `C stack overflow` loop
+- v1.7.6 is the interface rebuild. Every channel is its own menu, reached from
+  the left rail (AIM, ESP, ITEMS, SKINS, MOVE, SPOOF, EFFECTS, MISC, UPDATES).
+  Each page lays its settings out in left and right cards that grow as the
+  gear panels open, so a page is one scroll instead of a 540 px column.
+- **SKINS** is the skin changer's own menu now. It has two tabs — **SKINS** and
+  **WRAPS** — for the weapon you are holding, and it remembers the last pick per
+  weapon in `RivalsSkins.json`. Wraps can be applied with or without a skin.
+  Everything happens on your own view-model only: nothing is sent to the server
+  and other players never see it. **RE-APPLY** rebuilds the view-model if the
+  game replaced it, **CLEAR** goes back to your native skin and wrap.
+- **UPDATES** holds the release notes, the one-line loader and a copy button.
+- No global `setmetatable` or `__namecall` hooks are installed in any build, so
+  the loading-screen `ScriptContext.Error` re-entry / `C stack overflow` loop
   cannot come back.
+- v1.7.5 was the first hook-free skin changer: pick a weapon and choose a skin.
+- v1.7.4 was a safe-mode build: no global hooks and the skin/AC path disabled.
 - v1.7.4 was a safe-mode build: no global hooks and the skin/AC path disabled.
 - v1.7.3 removes the loading-screen function hook that caused
   `ScriptContext.Error` re-entry loops and nonstop `C stack overflow` spam.
@@ -61,8 +70,9 @@ Open the menu with **Right Ctrl**. Default panic key is **F11**.
   bot, no recoil, hit marker, kill say.
 - **ESP** — boxes, names, distance, health, skeleton, tracers, chams, weapon
   ESP, head dots, off-screen arrows, crosshair.
-- **ITEMS** — rapid fire, infinite ammo, no reload, auto sprint, backstab,
-  skin changer.
+- **ITEMS** — rapid fire, infinite ammo, no reload, auto sprint, backstab.
+- **SKINS** — client-side skins and wraps per weapon, with native restore.
+- **UPDATES** — release notes, loader string, license notes.
 - **MOVE** — fly, infinite jump, bhop, noclip, dash, spin bot, click TP,
   save/teleport.
 - **SPOOF** — anti-aim, server-position evasion, fake lag, hitbox shrink,

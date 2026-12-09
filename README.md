@@ -24,7 +24,15 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/" .. repo .. "/" .. r
 
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
 
-## Compatibility (v1.7.13)
+## Compatibility (v1.7.14)
+
+- v1.7.14: the skin engine no longer gives up if the cosmetic catalog isn't
+  ready at its 4-second check — it retries for up to 12 s. The SKINS page
+  works as soon as the engine API exists (not only after the ready flag),
+  fighter lookups are error-guarded, and an empty weapon browser now shows
+  an explanatory row instead of a blank panel. BROWSE moved next to
+  RE-APPLY in the button row.
+- v1.7.13 rebuilds aimbot smoothing: a wider response curve (slider 0 is
 
 - v1.7.13 rebuilds aimbot smoothing: a wider response curve (slider 0 is
   snappy, 0.9 is a slow drag, presets retuned to match), lag compensation so

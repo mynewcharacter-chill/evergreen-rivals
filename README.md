@@ -24,8 +24,11 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/" .. repo .. "/" .. r
 
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
 
-## Compatibility (v1.7.1)
+## Compatibility (v1.7.2)
 
+- v1.7.2 stops the cosmetic, player-data and view-model hooks from stacking on
+  every re-exec. That stacking caused growing lag and infinite `Stack overflow`
+  spam. The global `__namecall` hook is also disabled in this build.
 - v1.7.1 fixes a loader regression that could leave you stuck in third person
   with no weapon view-model and no jump/sprint/slide input. If you still see
   that after updating, rejoin the server once so Rivals' camera and input

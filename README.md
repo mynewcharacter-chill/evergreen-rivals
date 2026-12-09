@@ -24,7 +24,12 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/" .. repo .. "/" .. r
 
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
 
-## Compatibility (v1.7.43)
+## Compatibility (v1.7.44)
+
+- v1.7.44: Ragebot and Magic Bullet restored to the previous behavior:
+  shots fire through the game path and through-wall curve shots teleport
+  below the target again (backstab risk accepted per request).
+- v1.7.43: Ragebot fires through the game shooting path again (synthetic
 
 - v1.7.43: Ragebot fires through the game shooting path again (synthetic
   input, hook encodes the packet) -- direct-packet ShootEncoded attempts

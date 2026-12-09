@@ -24,7 +24,14 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/" .. repo .. "/" .. r
 
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
 
-## Compatibility (v1.7.28)
+## Compatibility (v1.7.29)
+
+- v1.7.29: Ragebot/Auto Fire fire via synthetic mouse input (mouse1click /
+  VirtualInputManager at crosshair center, Tool fallback) instead of only
+  `Tool:Activate`. In places without a match EnvironmentID, Ragebot engages
+  only while the aim key is held; in matches it auto-fires on same-match
+  enemies with no key required.
+- v1.7.28: Ragebot auto-fires whenever a same-match enemy is in range (no
 
 - v1.7.28: Ragebot auto-fires whenever a same-match enemy is in range (no
   aim key required); the match-end lock-on is prevented by an

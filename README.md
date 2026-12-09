@@ -24,7 +24,13 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/" .. repo .. "/" .. r
 
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
 
-## Compatibility (v1.7.29)
+## Compatibility (v1.7.30)
+
+- v1.7.30: targeting skips spawn-protected players (reference
+  `Entity.Data.IsInvincible` / InvincibilityParticles detection) across
+  aimbot, silent, magic, ragebot and trigger, and nothing fires while the
+  hub menu is open or a text box is focused.
+- v1.7.29: Ragebot/Auto Fire fire via synthetic mouse input (mouse1click /
 
 - v1.7.29: Ragebot/Auto Fire fire via synthetic mouse input (mouse1click /
   VirtualInputManager at crosshair center, Tool fallback) instead of only

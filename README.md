@@ -24,8 +24,31 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/" .. repo .. "/" .. r
 
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
 
-## Compatibility (v1.7.8)
+## Compatibility (v1.7.9)
 
+- v1.7.9 fixes the long-jump launch (velocity multiplied on every air jump
+  press, flinging you out of the map): long jump now applies once per
+  airtime with a capped speed, and infinite double jump allows 3 air jumps
+  per landing. The aimbot caps per-frame rotation, syncs the server view
+  rotation with your camera, and adds legit-mode jitter; FULL RAGE aim
+  smoothing is softened to 0.3. No client toggle can bypass a server-side
+  anti-cheat — these keep camera motion human-shaped instead.
+- Presets now apply fully: FULL RAGE / LEGIT persist the merged settings and
+  refresh the hub automatically, so every toggle, slider and dropdown shows
+  the preset state. A dedicated **Ragebot** (huge FOV snap + auto-fire) is in
+  the AIM Rage card and part of FULL RAGE.
+- First run shows an interface chooser: **Dashboard** (wide two-column) or
+  **ClickGUI** (narrow Vape-style category panels). The choice is saved per
+  device and can be changed anytime in MISC → Interface.
+- SKINS works without holding the weapon: pick any weapon from the WEAPON
+  list (catalog + your fighter items), choose skin/wrap, and it applies when
+  you equip it. Skin buttons show catalog thumbnails and Active loadout has
+  a live image preview.
+- Keysystem hardened: the saved key record no longer stores the plaintext
+  key — it stores a hash plus an HMAC-style signature over HWID+hash+time,
+  so editing the file to fake a master key no longer works. Five failed
+  attempts lock the gate for 30 s. Existing saved keys are re-entered once.
+  The obfuscator already re-randomizes per build (fresh 128-bit seed).
 - v1.7.8 is a hotfix for v1.7.7: the added counter/rage locals pushed the
   chunk over the executor Luau 200-local-register limit (`Out of local
   registers when trying to allocate vigFrame`), so the hub failed to load.
@@ -96,8 +119,8 @@ Open the menu with **Right Ctrl**. Default panic key is **F11**.
 - **ITEMS** — rapid fire, infinite ammo, no reload, auto sprint, backstab.
   Rage utility: auto swap, auto heal, auto ammo, auto respawn, anti katana,
   kill aura.
-- **SKINS** — client-side skins and wraps per weapon (with manual weapon
-  picker), native restore.
+- **SKINS** — client-side skins and wraps per weapon (manual weapon picker
+  works without holding it, catalog thumbnails + preview), native restore.
 - **UPDATES** — release notes, loader string, license notes, counter privacy.
 - **MOVE** — fly, infinite jump, bhop, noclip, dash, spin bot, click TP,
   save/teleport. Rage movement: walkspeed %, jump power, long jump,

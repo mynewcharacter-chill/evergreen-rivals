@@ -24,7 +24,12 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/" .. repo .. "/" .. r
 
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
 
-## Compatibility (v1.7.47)
+## Compatibility (v1.7.48)
+
+- v1.7.48: Anti-Katana fixed — deflect state read from item Inner
+  (_deflect_cooldown window vs Info.DeflectCooldown) instead of the
+  item wrapper, where the fields never existed.
+- v1.7.47: Aimbot Draw FOV restored — toggle in Aimbot settings draws a
 
 - v1.7.47: Aimbot Draw FOV restored — toggle in Aimbot settings draws a
   screen-center circle with radius = FOV value, colored by FOV color.

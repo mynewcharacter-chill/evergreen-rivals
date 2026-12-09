@@ -24,8 +24,17 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/" .. repo .. "/" .. r
 
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
 
-## Compatibility (v1.7.10)
+## Compatibility (v1.7.11)
 
+- v1.7.11 skin fixes: the SKINS/WRAPS tab buttons referenced a `refresh`
+  local declared after them (nil at click time) — now forward-declared;
+  weapon detection walks fighter Items with `pairs` again; the view-model
+  rebuild no longer requires ReplicatedClass to resolve (falls back to the
+  enum-map keys); VM validation accepts a Model-only view-model; module
+  resolution falls back to a descendant search; skin matching is
+  case-insensitive across catalog item fields. The SKINS status line shows
+  live engine diagnostics (`vm=`/`cli=`/`fight=`/`saved=`) and the weapon
+  dropdown updates itself on auto-detect.
 - v1.7.10 bugfix pass. The aimbot's camera helper built the CFrame facing
   *away* from the target (sign error) — that, not the anti-cheat, was aiming
   you backwards; fixed. Feature rows now respond to clicks on the switch

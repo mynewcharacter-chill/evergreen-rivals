@@ -24,7 +24,16 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/" .. repo .. "/" .. r
 
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
 
-## Compatibility (v1.7.14)
+## Compatibility (v1.7.15)
+
+- v1.7.15 fixes skin-built view-models that lacked Animations info (gun
+  errored with `index nil with 'Length'` on every reload/shoot). Rebuilt
+  VMs are validated for `Info.Animations` before equipping, serial clones
+  deep-copy nested tables, a failed primary build falls through to the
+  fallback, and the fallback now passes a full cloned serial to the game's
+  own `_CreateViewModel` instead of a minimal table (and no longer destroys
+  your current view-model before the replacement exists).
+- v1.7.14: the skin engine no longer gives up if the cosmetic catalog isn't
 
 - v1.7.14: the skin engine no longer gives up if the cosmetic catalog isn't
   ready at its 4-second check — it retries for up to 12 s. The SKINS page

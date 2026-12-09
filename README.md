@@ -24,7 +24,12 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/" .. repo .. "/" .. r
 
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
 
-## Compatibility (v1.7.34)
+## Compatibility (v1.7.35)
+
+- v1.7.35: ESP health/ammo bars aligned for this executor's centered
+  filled-square drawing (bars floated above their boxes in preview and
+  in-game); preview label corrected.
+- v1.7.34: fourth interface choice **Vape** — compact floating frame,
 
 - v1.7.34: fourth interface choice **Vape** — compact floating frame,
   slim header, top section tabs, single-column module cards, forced green

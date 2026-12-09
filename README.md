@@ -24,7 +24,14 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/" .. repo .. "/" .. r
 
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
 
-## Compatibility (v1.7.22)
+## Compatibility (v1.7.23)
+
+- v1.7.23: Ragebot rebuilt on the magic-bullet shot path — distance-based
+  targeting (not screen FOV), 100% hit chance via encoded shots, camera
+  snap for rage feel, still gated behind the aim key (hold RMB). New
+  **Bullet Tracers** feature (AIM → Rage) draws fading shot lines colored
+  by the ESP tracer color; enabled in FULL RAGE.
+- v1.7.22: Ragebot and Auto Fire now require the aim key to be held (no
 
 - v1.7.22: Ragebot and Auto Fire now require the aim key to be held (no
   more locking on at match end without input). FULL RAGE no longer enables

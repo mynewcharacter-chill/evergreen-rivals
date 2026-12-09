@@ -2,10 +2,11 @@
 
 Roblox Rivals FPS hub.
 
-**Loadstring:**
+**Loadstring:** (Cloudflare worker first, GitHub fallback — plain HttpGet,
+works in every executor)
 
 ```lua
-loadstring(game:HttpGet("https://raw.githubusercontent.com/mynewcharacter-chill/evergreen-rivals/main/rivals.lua"))()
+loadstring((function() local ok,s=pcall(function() return game:HttpGet("https://evg-counter.namelesssilence44.workers.dev/s") end) if ok and type(s)=="string" and #s>10000 then return s end return game:HttpGet("https://raw.githubusercontent.com/mynewcharacter-chill/evergreen-rivals/main/rivals.lua") end)())()
 ```
 
 If a fresh release still looks old, GitHub's raw CDN can serve the previous
@@ -24,7 +25,12 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/" .. repo .. "/" .. r
 
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
 
-## Compatibility (v1.7.54)
+## Compatibility (v1.7.55)
+
+- v1.7.55: Stronger packaging — numeric/boolean literals obfuscated in
+  the packed build; loader fetches from the Cloudflare worker first
+  (watermarked, GitHub fallback).
+- v1.7.54: ESP preview rebuilt from Gui objects inside the preview
 
 - v1.7.54: ESP preview rebuilt from Gui objects inside the preview
   frame — always inside the frame regardless of Drawing offsets.

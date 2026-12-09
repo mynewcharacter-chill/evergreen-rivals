@@ -24,17 +24,21 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/" .. repo .. "/" .. r
 
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
 
-## Compatibility (v1.7.0)
+## Compatibility (v1.7.1)
 
+- v1.7.1 fixes a loader regression that could leave you stuck in third person
+  with no weapon view-model and no jump/sprint/slide input. If you still see
+  that after updating, rejoin the server once so Rivals' camera and input
+  scripts restart.
 - Re-executing shuts the previous run down first, so hooks, loops and Drawing
   objects no longer stack up and cause lag or conflicts.
 - Hooks and weapon view-model overrides are error-isolated, so a game update
   can't break equip or shooting.
 - Fly, noclip, freecam, lighting and particles restore themselves when you
   close the hub or re-execute.
-- Dash survives the game consuming its key (`gameProcessedEvent`), and backstab
-  auto-equips a melee from your Backpack and primes the item modules, so the
-  first use works without a manual weapon interaction.
+- Dash survives the game consuming its key (`gameProcessedEvent`). Backstab
+  primes the melee item modules and only equips from your Backpack when no
+  firearm is out, so right-click aim is never stolen.
 - The executor name/version prints on load (`[Rivals] executor: ...`) to make
   compatibility reports easier.
 

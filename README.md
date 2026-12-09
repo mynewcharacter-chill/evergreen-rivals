@@ -24,7 +24,20 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/" .. repo .. "/" .. r
 
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
 
-## Compatibility (v1.7.40)
+## Compatibility (v1.7.42)
+
+- v1.7.42: Ragebot fires primarily with KiciaHook's ShootEncoded packets
+  (direct UseItem shots, no mouse clicks, no body movement). The
+  curve-origin teleport is scrapped; through-wall magic shots fall back
+  to the old teleport-below-target method, now guarded so it never lands
+  you on a melee holder. Synthetic mouse fire remains last-resort fallback.
+- v1.7.41: Ragebot fires with KiciaHook's ShootEncoded method — direct
+
+- v1.7.41: Ragebot fires with KiciaHook's ShootEncoded method — direct
+  UseItem packets with sentinel encoded CFrames (look down/up by relative
+  height) plus the target part reference; synthetic mouse remains as
+  fallback. Shoot-ready gating, shoot frames and On Empty strategy kept.
+- v1.7.40: Ragebot follows KiciaHook logic — fires only when the gun's
 
 - v1.7.40: Ragebot follows KiciaHook logic — fires only when the gun's
   shoot cooldown has elapsed, Shoot Frames gating, hacker/health-lead

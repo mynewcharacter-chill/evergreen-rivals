@@ -24,7 +24,12 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/" .. repo .. "/" .. r
 
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
 
-## Compatibility (v1.7.45)
+## Compatibility (v1.7.46)
+
+- v1.7.46: ESP preview box rebuilt from lines (Square anchoring shifted
+  it out of the frame in this executor); dummy recentered in a taller
+  preview frame and hidden when scrolled out of view.
+- v1.7.45: Fixed dragging feature sliders also moving the whole window,
 
 - v1.7.45: Fixed dragging feature sliders also moving the whole window,
   and lowered/compacted the ESP preview dummy so its labels sit inside

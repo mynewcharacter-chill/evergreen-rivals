@@ -24,7 +24,11 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/" .. repo .. "/" .. r
 
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
 
-## Compatibility (v1.7.48)
+## Compatibility (v1.7.49)
+
+- v1.7.49: New Reports tab under UPDATES with Bug Report and Feature
+  Suggestion forms (sent to the counter worker, clipboard backup).
+- v1.7.48: Anti-Katana fixed — deflect state read from item Inner
 
 - v1.7.48: Anti-Katana fixed — deflect state read from item Inner
   (_deflect_cooldown window vs Info.DeflectCooldown) instead of the

@@ -28,7 +28,12 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/" .. repo .. "/" .. r
 
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
 
-## Compatibility (v1.7.63)
+## Compatibility (v1.7.64)
+
+- v1.7.64: Anti-Katana rework — deflect timer read from Inner/item/Data/Get,
+  katana detection via weapon name incl. Tool fallback, heuristic range
+  widened to shooting distance.
+- v1.7.63: Stretch guard made relative to the stretch scale and a final
 
 - v1.7.63: Stretch guard made relative to the stretch scale and a final
   RenderPriority.First application point added.

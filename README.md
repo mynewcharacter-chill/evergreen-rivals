@@ -24,8 +24,19 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/" .. repo .. "/" .. r
 
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
 
-## Compatibility (v1.7.9)
+## Compatibility (v1.7.10)
 
+- v1.7.10 bugfix pass. The aimbot's camera helper built the CFrame facing
+  *away* from the target (sign error) — that, not the anti-cheat, was aiming
+  you backwards; fixed. Feature rows now respond to clicks on the switch
+  itself (the hit area previously excluded the right-hand 90 px), sliders
+  accept knob drags, and preset toggle syncing actually registers (it stored
+  nil before). Auto-swap now waits for a sustained empty mag and never swaps
+  mid-reload or with infinite ammo/no reload on. Backstab can equip a melee
+  from your backpack when your hands are free and tells you when no melee is
+  in your loadout. Skin picker diagnostics show weapon + option count, and
+  catalog/fighter lookups are error-guarded. UI chooser previews are now
+  detailed mock windows instead of blank boxes.
 - v1.7.9 fixes the long-jump launch (velocity multiplied on every air jump
   press, flinging you out of the map): long jump now applies once per
   airtime with a capped speed, and infinite double jump allows 3 air jumps

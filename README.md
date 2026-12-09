@@ -24,7 +24,12 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/" .. repo .. "/" .. r
 
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
 
-## Compatibility (v1.7.24)
+## Compatibility (v1.7.25)
+
+- v1.7.25: feature search bar under the page header — type to live-filter
+  every feature/button across all menus; click a result to jump to its
+  menu (the row flashes). Clearing the search returns to your menu.
+- v1.7.24: Aimbot rebuilt on the reference model — pitch/yaw decomposition
 
 - v1.7.24: Aimbot rebuilt on the reference model — pitch/yaw decomposition
   with Smooth / Linear / Spring / Adaptive smoothing modes (new dropdown

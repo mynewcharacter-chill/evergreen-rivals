@@ -28,7 +28,11 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/" .. repo .. "/" .. r
 
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
 
-## Compatibility (v1.7.62)
+## Compatibility (v1.7.63)
+
+- v1.7.63: Stretch guard made relative to the stretch scale and a final
+  RenderPriority.First application point added.
+- v1.7.62: Stretch scale matrix re-applied on RenderStepped (with
 
 - v1.7.62: Stretch scale matrix re-applied on RenderStepped (with
   already-scaled guard) so camera-controller overwrites can't cancel it.

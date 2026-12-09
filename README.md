@@ -24,7 +24,13 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/" .. repo .. "/" .. r
 
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
 
-## Compatibility (v1.7.35)
+## Compatibility (v1.7.36)
+
+- v1.7.36: Vape interface rebuilt from the VapeV3 source layout —
+  transparent shell, two floating panels (EVERGREEN categories + module
+  panel), drag either panel to move, green accent, single-column cards.
+  Also fixes a dangling Updates bullet that could abort loading.
+- v1.7.35: ESP health/ammo bars aligned for this executor's centered
 
 - v1.7.35: ESP health/ammo bars aligned for this executor's centered
   filled-square drawing (bars floated above their boxes in preview and

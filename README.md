@@ -24,8 +24,10 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/" .. repo .. "/" .. r
 
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
 
-## Compatibility (v1.7.2)
+## Compatibility (v1.7.3)
 
+- v1.7.3 removes the loading-screen function hook that caused
+  `ScriptContext.Error` re-entry loops and nonstop `C stack overflow` spam.
 - v1.7.2 stops the cosmetic, player-data and view-model hooks from stacking on
   every re-exec. That stacking caused growing lag and infinite `Stack overflow`
   spam. The global `__namecall` hook is also disabled in this build.

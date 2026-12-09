@@ -28,7 +28,11 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/" .. repo .. "/" .. r
 
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
 
-## Compatibility (v1.7.59)
+## Compatibility (v1.7.60)
+
+- v1.7.60: Stretch Resolution (MISC) — aspect-based FOV compensation
+  (4:3/16:10/3:2/5:4/16:9), no black bars, composes with Camera FOV/Zoom.
+- v1.7.59: Bullet Tracers fixed (Drawing library now resolved properly)
 
 - v1.7.59: Bullet Tracers fixed (Drawing library now resolved properly)
   and customizable — Thickness (1–8) and Color next to Lifetime.

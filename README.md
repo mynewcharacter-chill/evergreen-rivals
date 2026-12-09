@@ -24,7 +24,14 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/" .. repo .. "/" .. r
 
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
 
-## Compatibility (v1.7.42)
+## Compatibility (v1.7.43)
+
+- v1.7.43: Ragebot fires through the game shooting path again (synthetic
+  input, hook encodes the packet) -- direct-packet ShootEncoded attempts
+  spent ammo without registering hits and are dropped. Through-wall
+  shots move your body to the validated curve origin first and encode
+  from there.
+- v1.7.42: Ragebot encoded shots use real EncodeCFrame output from a
 
 - v1.7.42: Ragebot encoded shots use real EncodeCFrame output from a
   validated line-of-sight origin (your body briefly moves to that origin

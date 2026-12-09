@@ -8,6 +8,10 @@ Roblox Rivals FPS hub.
 loadstring(game:HttpGet("https://raw.githubusercontent.com/mynewcharacter-chill/evergreen-rivals/main/rivals.lua"))()
 ```
 
+This loads a small stub: enter your key, it is verified by the Cloudflare
+worker, and only then is the full hub downloaded from Cloudflare and executed.
+The hub itself is not on GitHub.
+
 If a fresh release still looks old, GitHub's raw CDN can serve the previous
 copy for a few minutes. Add a cache-buster or load a pinned commit:
 
@@ -24,7 +28,12 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/" .. repo .. "/" .. r
 
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
 
-## Compatibility (v1.7.54)
+## Compatibility (v1.7.56)
+
+- v1.7.56: Delivery restructured after the v1.7.55 rollback — GitHub hosts
+  a small stub that prompts for your key; the Cloudflare worker verifies
+  it (master key or work.ink) and only then serves the full hub payload.
+- v1.7.54: ESP preview rebuilt from Gui objects inside the preview
 
 - v1.7.54: ESP preview rebuilt from Gui objects inside the preview
   frame — always inside the frame regardless of Drawing offsets.

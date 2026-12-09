@@ -24,7 +24,15 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/" .. repo .. "/" .. r
 
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
 
-## Compatibility (v1.7.30)
+## Compatibility (v1.7.31)
+
+- v1.7.31: New Flickbot (AIM → Rage) scalped from KiciaHook v3 — aim-key
+  press flicks the view to the best target along a curved, humanized
+  trajectory (duration/curvature/humanness), optionally fires after the
+  shot delay, then cools down. Draw FOV circle removed entirely. ESP
+  weapon names now resolve via fighter items and show [DEFLECT] on
+  katana-blocking players.
+- v1.7.30: targeting skips spawn-protected players (reference
 
 - v1.7.30: targeting skips spawn-protected players (reference
   `Entity.Data.IsInvincible` / InvincibilityParticles detection) across

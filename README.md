@@ -24,7 +24,12 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/" .. repo .. "/" .. r
 
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
 
-## Compatibility (v1.7.17)
+## Compatibility (v1.7.18)
+
+- v1.7.18: BROWSE now opens a proper popup weapon browser (searchable,
+  scrollable, USE EQUIPPED shortcut) instead of an inline panel, with
+  load errors and empty lists reported as toasts.
+- v1.7.17: backstab and dash now work with Evasion on. Evasion publishes its
 
 - v1.7.17: backstab and dash now work with Evasion on. Evasion publishes its
   last real CFrame; backstab searches from it during the fake-CFrame window

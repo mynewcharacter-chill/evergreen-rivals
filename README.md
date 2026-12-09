@@ -28,7 +28,11 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/" .. repo .. "/" .. r
 
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
 
-## Compatibility (v1.7.58)
+## Compatibility (v1.7.59)
+
+- v1.7.59: Bullet Tracers fixed (Drawing library now resolved properly)
+  and customizable — Thickness (1–8) and Color next to Lifetime.
+- v1.7.58: Through-wall curve shots apply to every target with aligned
 
 - v1.7.58: Through-wall curve shots apply to every target with aligned
   teleport/encode origins and replication settle waits; Backstab

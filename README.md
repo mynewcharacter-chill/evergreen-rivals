@@ -24,7 +24,14 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/" .. repo .. "/" .. r
 
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
 
-## Compatibility (v1.7.25)
+## Compatibility (v1.7.26)
+
+- v1.7.26: Aimbot now writes through the game's own CameraController
+  rotation (`SetRotation`) when available — the reference method — instead
+  of only poking `cam.CFrame`, which the game's camera step overwrites
+  each frame. CFrame fallback moved to very late render priority.
+  Targeting falls back Head → HitboxHead → HumanoidRootPart.
+- v1.7.25: feature search bar under the page header — type to live-filter
 
 - v1.7.25: feature search bar under the page header — type to live-filter
   every feature/button across all menus; click a result to jump to its

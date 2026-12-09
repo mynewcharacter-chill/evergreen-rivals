@@ -24,7 +24,13 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/" .. repo .. "/" .. r
 
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
 
-## Compatibility (v1.7.38)
+## Compatibility (v1.7.39)
+
+- v1.7.39: through-wall curve shots now briefly move you to the
+  line-of-sight origin point near you (never onto the enemy) so encoded
+  shots validate from your real position, with a wider origin search.
+  ESP bars are lines in preview and in-game.
+- v1.7.38: Anti-Backstab defense (detect melee enemies sliding in from
 
 - v1.7.38: Anti-Backstab defense (detect melee enemies sliding in from
   behind, face them, Ragebot prioritizes them) and ESP bars redrawn as

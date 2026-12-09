@@ -24,7 +24,15 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/" .. repo .. "/" .. r
 
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
 
-## Compatibility (v1.7.11)
+## Compatibility (v1.7.12)
+
+- v1.7.12: SKINS gets a proper **weapon browser** — tap **BROWSE** in Active
+  loadout, scroll/search every weapon, tap one, and customize it without
+  holding it; picks save and apply automatically on equip. **USE EQUIPPED**
+  snaps back to your held weapon. **No Reload is removed** (UI, engine and
+  presets), and **Auto Swap is out of the FULL RAGE preset** (still available
+  manually under ITEMS → Rage Utility).
+- v1.7.11 skin fixes: the SKINS/WRAPS tab buttons referenced a `refresh`
 
 - v1.7.11 skin fixes: the SKINS/WRAPS tab buttons referenced a `refresh`
   local declared after them (nil at click time) — now forward-declared;

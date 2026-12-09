@@ -24,9 +24,27 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/" .. repo .. "/" .. r
 
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
 
-## Compatibility (v1.7.6)
+## Compatibility (v1.7.7)
 
-- v1.7.6 is the interface rebuild. Every channel is its own menu, reached from
+- v1.7.7 adds the rage feature set (24 new toggles) plus two built-in presets
+  in **MISC → Config**: **FULL RAGE** and **LEGIT**. FULL RAGE enables magic
+  aim at 100%, no-spread, fast shoot/reload/equip, instant scope, bullet
+  speed, auto-fire, auto-swap on empty, auto heal/ammo pickup, auto-respawn,
+  anti-katana, kill aura, boosted movement and server-angle spin. LEGIT is
+  aimbot-only with team/visibility checks under Legit Mode caps; every rage
+  toggle is off. Presets apply instantly and sync the toggle visuals.
+- The aimbot step was rebuilt: it rotates the camera in place instead of
+  lerping the whole CFrame (which drifted the camera toward the target and
+  snapped), uses delta-time smoothing so it feels identical at any FPS, and
+  holds a short target lock instead of re-scanning every frame.
+- **SKINS** now has a weapon picker at the top of Active loadout. If
+  auto-detect misses your equipped weapon, choose it from the WEAPON list —
+  skins and wraps load for that weapon either way.
+- A live **users** counter sits at the top-left of the menu. It reports
+  distinct players seen in the last 3 minutes; click it for a 24-hour graph
+  (15-minute buckets). **UPDATES → Privacy** shows your device id and can
+  pause your own presence beats; owner runs are excluded server-side.
+- v1.7.6 was the interface rebuild. Every channel is its own menu, reached from
   the left rail (AIM, ESP, ITEMS, SKINS, MOVE, SPOOF, EFFECTS, MISC, UPDATES).
   Each page lays its settings out in left and right cards that grow as the
   gear panels open, so a page is one scroll instead of a 540 px column.
@@ -67,19 +85,25 @@ Open the menu with **Right Ctrl**. Default panic key is **F11**.
 ## Features
 
 - **AIM** — aimbot, prediction, silent aim, backtrack, magic bullet, trigger
-  bot, no recoil, hit marker, kill say.
+  bot, no recoil, hit marker, kill say. Rage: no spread, rage recoil %,
+  fast shoot/reload/equip, instant scope, bullet speed, auto fire.
 - **ESP** — boxes, names, distance, health, skeleton, tracers, chams, weapon
   ESP, head dots, off-screen arrows, crosshair.
 - **ITEMS** — rapid fire, infinite ammo, no reload, auto sprint, backstab.
-- **SKINS** — client-side skins and wraps per weapon, with native restore.
-- **UPDATES** — release notes, loader string, license notes.
+  Rage utility: auto swap, auto heal, auto ammo, auto respawn, anti katana,
+  kill aura.
+- **SKINS** — client-side skins and wraps per weapon (with manual weapon
+  picker), native restore.
+- **UPDATES** — release notes, loader string, license notes, counter privacy.
 - **MOVE** — fly, infinite jump, bhop, noclip, dash, spin bot, click TP,
-  save/teleport.
+  save/teleport. Rage movement: walkspeed %, jump power, long jump,
+  infinite double jump, speed boost, void while reloading.
 - **SPOOF** — anti-aim, server-position evasion, fake lag, hitbox shrink,
   self-invisible, name/AFK spoof, silent walk, fake chat and killfeed.
+  Rage: server angle, cheater detector, footsteps.
 - **MISC** — notifications, third person, camera FOV, zoom, spectate,
   anti-flashbang, anti camera shake, Legit Mode, HUD list, 3-slot config
-  profiles, theme and UI scale.
+  profiles, FULL RAGE and LEGIT presets, FPS unlock, theme and UI scale.
 - **EFFECTS** — snow, rain, lightning, embers, fog, bloom, sun rays, night
   vision, color correction, vignette.
 

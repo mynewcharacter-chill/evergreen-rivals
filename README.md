@@ -24,7 +24,11 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/" .. repo .. "/" .. r
 
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
 
-## Compatibility (v1.7.46)
+## Compatibility (v1.7.47)
+
+- v1.7.47: Aimbot Draw FOV restored — toggle in Aimbot settings draws a
+  screen-center circle with radius = FOV value, colored by FOV color.
+- v1.7.46: ESP preview box rebuilt from lines (Square anchoring shifted
 
 - v1.7.46: ESP preview box rebuilt from lines (Square anchoring shifted
   it out of the frame in this executor); dummy recentered in a taller

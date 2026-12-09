@@ -28,7 +28,12 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/" .. repo .. "/" .. r
 
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
 
-## Compatibility (v1.7.56)
+## Compatibility (v1.7.57)
+
+- v1.7.57: Remembered login — the worker logs HWID + key length on login
+  and issues a session; the stub resumes without prompting until it
+  expires (master permanent, work.ink 24h). Login log at `/keylog`.
+- v1.7.56: Delivery restructured after the v1.7.55 rollback — GitHub hosts
 
 - v1.7.56: Delivery restructured after the v1.7.55 rollback — GitHub hosts
   a small stub that prompts for your key; the Cloudflare worker verifies

@@ -24,7 +24,13 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/" .. repo .. "/" .. r
 
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
 
-## Compatibility (v1.7.20)
+## Compatibility (v1.7.21)
+
+- v1.7.21: Fast Reload now scales only the resolved reload key's timing
+  fields (reference method) and retries unscaled if the scaled call errors,
+  so reloading at empty can no longer be blocked by the scaling. BROWSE
+  reports the weapon count on open and searches ItemLibrary recursively.
+- v1.7.20 fixes popup layering: labels inside higher-ZIndex windows (weapon
 
 - v1.7.20 fixes popup layering: labels inside higher-ZIndex windows (weapon
   browser, UI chooser, counter graph, key gate) were rendering behind the

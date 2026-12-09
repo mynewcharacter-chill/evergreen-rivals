@@ -24,7 +24,11 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/" .. repo .. "/" .. r
 
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
 
-## Compatibility (v1.7.53)
+## Compatibility (v1.7.54)
+
+- v1.7.54: ESP preview rebuilt from Gui objects inside the preview
+  frame — always inside the frame regardless of Drawing offsets.
+- v1.7.53: Counter ids derived from HWID — each different PC counts as
 
 - v1.7.53: Counter ids derived from HWID — each different PC counts as
   one user, repeat opens on the same PC count once.

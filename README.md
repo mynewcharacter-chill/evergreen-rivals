@@ -24,7 +24,13 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/" .. repo .. "/" .. r
 
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
 
-## Compatibility (v1.7.39)
+## Compatibility (v1.7.40)
+
+- v1.7.40: Ragebot follows KiciaHook logic — fires only when the gun's
+  shoot cooldown has elapsed, Shoot Frames gating, hacker/health-lead
+  target priority, and On Empty weapon strategy (Reload/Swap/
+  SwapOrReload by reserve).
+- v1.7.39: through-wall curve shots now briefly move you to the
 
 - v1.7.39: through-wall curve shots now briefly move you to the
   line-of-sight origin point near you (never onto the enemy) so encoded

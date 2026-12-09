@@ -24,7 +24,15 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/" .. repo .. "/" .. r
 
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
 
-## Compatibility (v1.7.37)
+## Compatibility (v1.7.38)
+
+- v1.7.38: Anti-Backstab defense (detect melee enemies sliding in from
+  behind, face them, Ragebot prioritizes them) and ESP bars redrawn as
+  lines so they sit exactly on the box. Magic Bullet's curve no longer
+  teleports your body to the target — shots are encoded from an offset
+  origin instead, so you can't be counter-backstabbed at their position.
+  Also fixes a dangling Updates bullet that could abort loading.
+- v1.7.37: Vape is now the only interface (chooser and MISC switch rows
 
 - v1.7.37: Vape is now the only interface (chooser and MISC switch rows
   removed; saved choices are ignored). Duplicate features removed after a

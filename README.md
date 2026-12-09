@@ -24,7 +24,10 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/" .. repo .. "/" .. r
 
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
 
-## Compatibility (v1.7.49)
+## Compatibility (v1.7.50)
+
+- v1.7.50: Loader card pinned to the top of UPDATES.
+- v1.7.49: New Reports tab under UPDATES with Bug Report and Feature
 
 - v1.7.49: New Reports tab under UPDATES with Bug Report and Feature
   Suggestion forms (sent to the counter worker, clipboard backup).

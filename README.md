@@ -24,7 +24,16 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/" .. repo .. "/" .. r
 
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
 
-## Compatibility (v1.7.31)
+## Compatibility (v1.7.32)
+
+- v1.7.32: third interface choice **Grid** (top channel tabs, wide
+  two-column cards) alongside Dashboard and ClickGUI — selectable in the
+  startup chooser or MISC → Interface. ESP tab gains a live preview pane.
+  Scalped from KiciaHook v3: surface aim point with reduction %, trigger
+  reaction delay, aimbot activation chance, ESP ammo bar, hacker marking
+  in ESP, tracer lifetime, viewmodel offset, no weapon motion, and katana
+  manipulate (aim low through deflect).
+- v1.7.31: New Flickbot (AIM → Rage) scalped from KiciaHook v3 — aim-key
 
 - v1.7.31: New Flickbot (AIM → Rage) scalped from KiciaHook v3 — aim-key
   press flicks the view to the best target along a curved, humanized

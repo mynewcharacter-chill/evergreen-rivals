@@ -24,7 +24,11 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/" .. repo .. "/" .. r
 
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
 
-## Compatibility (v1.7.32)
+## Compatibility (v1.7.33)
+
+- v1.7.33: interface switching defined early in load so MISC → Interface
+  rows always work; fallback saves the choice and applies on next execute.
+- v1.7.32: third interface choice **Grid** (top channel tabs, wide
 
 - v1.7.32: third interface choice **Grid** (top channel tabs, wide
   two-column cards) alongside Dashboard and ClickGUI — selectable in the

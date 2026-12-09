@@ -24,7 +24,14 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/" .. repo .. "/" .. r
 
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
 
-## Compatibility (v1.7.19)
+## Compatibility (v1.7.20)
+
+- v1.7.20 fixes popup layering: labels inside higher-ZIndex windows (weapon
+  browser, UI chooser, counter graph, key gate) were rendering behind the
+  window background. All hub ScreenGuis now use Sibling ZIndex behavior.
+  The weapon browser search starts empty (a stray default text filtered
+  out every weapon) and the browser window is draggable by its title bar.
+- v1.7.19 fixes the weapon-list nil call (`_skinItemName` was used before
 
 - v1.7.19 fixes the weapon-list nil call (`_skinItemName` was used before
   its declaration) that broke BROWSE. Skin rebuilds now resolve the skin's

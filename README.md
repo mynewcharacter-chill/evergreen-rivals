@@ -24,12 +24,16 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/" .. repo .. "/" .. r
 
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
 
-## Compatibility (v1.7.4)
+## Compatibility (v1.7.5)
 
-- v1.7.4 is a safe-mode build: it installs no global hooks and disables the
-  skin/AC bypass path entirely. This stops the loading-screen
-  `ScriptContext.Error` re-entry / `C stack overflow` loop. Gameplay features
-  are unaffected.
+- v1.7.5 restores a working skin changer without global hooks. Pick a weapon,
+  open **ITEMS → Skin Changer**, and choose a skin. The hub rebuilds only your
+  own weapon view-model locally, so the skin is visible to you and is not sent
+  to the server or other players. The last picked skin is saved per weapon.
+- v1.7.5 still installs no global `setmetatable` or `__namecall` hooks, so the
+  loading-screen `ScriptContext.Error` re-entry / `C stack overflow` loop
+  cannot come back.
+- v1.7.4 was a safe-mode build: no global hooks and the skin/AC path disabled.
 - v1.7.3 removes the loading-screen function hook that caused
   `ScriptContext.Error` re-entry loops and nonstop `C stack overflow` spam.
 - v1.7.2 stops the cosmetic, player-data and view-model hooks from stacking on
@@ -58,7 +62,7 @@ Open the menu with **Right Ctrl**. Default panic key is **F11**.
 - **ESP** — boxes, names, distance, health, skeleton, tracers, chams, weapon
   ESP, head dots, off-screen arrows, crosshair.
 - **ITEMS** — rapid fire, infinite ammo, no reload, auto sprint, backstab,
-  skin unlocker.
+  skin changer.
 - **MOVE** — fly, infinite jump, bhop, noclip, dash, spin bot, click TP,
   save/teleport.
 - **SPOOF** — anti-aim, server-position evasion, fake lag, hitbox shrink,

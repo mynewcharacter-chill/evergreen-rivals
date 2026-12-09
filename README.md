@@ -24,7 +24,13 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/" .. repo .. "/" .. r
 
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
 
-## Compatibility (v1.7.23)
+## Compatibility (v1.7.24)
+
+- v1.7.24: Aimbot rebuilt on the reference model — pitch/yaw decomposition
+  with Smooth / Linear / Spring / Adaptive smoothing modes (new dropdown
+  in AIM settings), lag compensation, deadzone, and sticky target lock.
+  Crosshair feature removed.
+- v1.7.23: Ragebot rebuilt on the magic-bullet shot path — distance-based
 
 - v1.7.23: Ragebot rebuilt on the magic-bullet shot path — distance-based
   targeting (not screen FOV), 100% hit chance via encoded shots, camera

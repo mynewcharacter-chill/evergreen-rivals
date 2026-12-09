@@ -24,7 +24,15 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/" .. repo .. "/" .. r
 
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
 
-## Compatibility (v1.7.18)
+## Compatibility (v1.7.19)
+
+- v1.7.19 fixes the weapon-list nil call (`_skinItemName` was used before
+  its declaration) that broke BROWSE. Skin rebuilds now resolve the skin's
+  own view-model class (Plex-style) and validate reload/shoot animation
+  descriptors against the item info before equipping, fixing empty-mag
+  reload errors (`Gun:237 index nil with 'Length'`). FULL RAGE preset now
+  also sets backstab to max range (500) with return-after enabled.
+- v1.7.18: BROWSE now opens a proper popup weapon browser (searchable,
 
 - v1.7.18: BROWSE now opens a proper popup weapon browser (searchable,
   scrollable, USE EQUIPPED shortcut) instead of an inline panel, with

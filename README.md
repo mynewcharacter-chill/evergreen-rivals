@@ -24,7 +24,11 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/" .. repo .. "/" .. r
 
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
 
-## Compatibility (v1.7.52)
+## Compatibility (v1.7.53)
+
+- v1.7.53: Counter ids derived from HWID — each different PC counts as
+  one user, repeat opens on the same PC count once.
+- v1.7.52: User counter ids derived from the account (hashed), so repeat
 
 - v1.7.52: User counter ids derived from the account (hashed), so repeat
   opens count once; owner exclusion removed from the worker.

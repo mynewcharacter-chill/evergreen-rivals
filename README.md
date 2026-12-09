@@ -24,7 +24,13 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/" .. repo .. "/" .. r
 
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
 
-## Compatibility (v1.7.21)
+## Compatibility (v1.7.22)
+
+- v1.7.22: Ragebot and Auto Fire now require the aim key to be held (no
+  more locking on at match end without input). FULL RAGE no longer enables
+  the Aimbot (Magic Bullet covers it). The UPDATES page history is
+  consolidated into the newest three release cards plus one summary card.
+- v1.7.21: Fast Reload now scales only the resolved reload key's timing
 
 - v1.7.21: Fast Reload now scales only the resolved reload key's timing
   fields (reference method) and retries unscaled if the scaled call errors,

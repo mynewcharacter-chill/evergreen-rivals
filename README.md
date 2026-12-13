@@ -28,7 +28,13 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/" .. repo .. "/" .. r
 
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
 
-## Compatibility (v1.7.76)
+## Compatibility (v1.7.77)
+
+- v1.7.77: Aimbot uses KiciaHook's controller write (metatable SetRotation
+  via coroutine, verified write-back, mouse-move fallback, runs last);
+  skin equip destroys old VM first with proto-fetched Destroy/Equip at
+  identity 2.
+- v1.7.76: Aimbot rotation now uses the KiciaHook write path (metatable SetRotation
 
 - v1.7.76: Aimbot uses KiciaHook's rotation write (metatable SetRotation
   via coroutine.wrap, verified write-back); skin builds use

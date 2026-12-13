@@ -28,7 +28,11 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/" .. repo .. "/" .. r
 
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
 
-## Compatibility (v1.7.83)
+## Compatibility (v1.7.84)
+
+- v1.7.84: Aimbot disables Humanoid AutoRotate while locked so body yaw
+  sync persists (restored on release); aim-ctrl status in Diagnostics.
+- v1.7.83: Aimbot body-facing sync moved to RenderStepped re-apply (can't
 
 - v1.7.83: Aimbot body-facing sync moved to RenderStepped re-apply (can't
   be overwritten); skin requires try plain elevated require first.

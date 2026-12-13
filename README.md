@@ -28,7 +28,12 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/" .. repo .. "/" .. r
 
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
 
-## Compatibility (v1.7.65)
+## Compatibility (v1.7.66)
+
+- v1.7.66: Silent-aim hook installs lazily with retry (modules re-resolved
+  until ready) — fixes slow executors (Solara) where GunModule/UtilityModule
+  weren't ready at load.
+- v1.7.65: Anti-Katana rebuilt KiciaHook-style — timed deflect detection
 
 - v1.7.65: Anti-Katana rebuilt KiciaHook-style — timed deflect detection
   shapes shots from a side-below origin outside the deflect cone

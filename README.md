@@ -28,7 +28,11 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/" .. repo .. "/" .. r
 
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
 
-## Compatibility (v1.7.80)
+## Compatibility (v1.7.81)
+
+- v1.7.81: Skin changer gains unlock-all data layer (ownership checks +
+  weapon-data merge, gist-adapted; originals restored on cleanup).
+- v1.7.80: Aimbot fallback re-apply is rotation-only (no position snap);
 
 - v1.7.80: Aimbot fallback re-apply is rotation-only (no position snap);
   aim math normalizes stretch-scaled camera basis before angle reads.

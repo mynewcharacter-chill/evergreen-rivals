@@ -28,7 +28,12 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/" .. repo .. "/" .. r
 
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
 
-## Compatibility (v1.7.74)
+## Compatibility (v1.7.75)
+
+- v1.7.75: Skin engine initializes lazily on first SKINS-tab open (no
+  forced game-module loads at startup); aimbot controller require retries
+  at identity 2.
+- v1.7.74: Skin init unblocked — async enum builder, long catalog retry,
 
 - v1.7.74: Skin init unblocked — async enum builder, long catalog retry,
   lazy FighterController re-resolution for weapon detection.

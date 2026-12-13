@@ -28,7 +28,11 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/" .. repo .. "/" .. r
 
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
 
-## Compatibility (v1.7.82)
+## Compatibility (v1.7.83)
+
+- v1.7.83: Aimbot body-facing sync moved to RenderStepped re-apply (can't
+  be overwritten); skin requires try plain elevated require first.
+- v1.7.82: Aimbot syncs character yaw to aim yaw while locked so shots
 
 - v1.7.82: Aimbot syncs character yaw to aim yaw while locked so shots
   follow the crosshair instead of your previous facing.

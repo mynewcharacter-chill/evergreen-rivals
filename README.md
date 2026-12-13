@@ -28,7 +28,11 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/" .. repo .. "/" .. r
 
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
 
-## Compatibility (v1.7.72)
+## Compatibility (v1.7.73)
+
+- v1.7.73: Gui skeleton inset leftover removed; skin init requires game
+  modules at identity 2 with retries (Solara load failures).
+- v1.7.72: Lazy game-module resolution (no synchronous startup requires),
 
 - v1.7.72: Lazy game-module resolution (no synchronous startup requires),
   identity-8 restore after identity-2 attempts, no blocking Enum wait.

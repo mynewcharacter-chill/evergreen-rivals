@@ -28,7 +28,11 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/" .. repo .. "/" .. r
 
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
 
-## Compatibility (v1.7.66)
+## Compatibility (v1.7.67)
+
+- v1.7.67: Crash fix — recent additions moved off chunk locals onto
+  Runtime fields (200-register limit on stricter executors).
+- v1.7.66: Silent-aim hook installs lazily with retry (modules re-resolved
 
 - v1.7.66: Silent-aim hook installs lazily with retry (modules re-resolved
   until ready) — fixes slow executors (Solara) where GunModule/UtilityModule

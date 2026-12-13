@@ -28,11 +28,13 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/" .. repo .. "/" .. r
 
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
 
-## Compatibility (v1.7.81)
+## Compatibility (v1.7.82)
+
+- v1.7.82: Aimbot syncs character yaw to aim yaw while locked so shots
+  follow the crosshair instead of your previous facing.
 
 - v1.7.81: Skin changer gains unlock-all data layer (ownership checks +
   weapon-data merge, gist-adapted; originals restored on cleanup).
-- v1.7.80: Aimbot fallback re-apply is rotation-only (no position snap);
 
 - v1.7.80: Aimbot fallback re-apply is rotation-only (no position snap);
   aim math normalizes stretch-scaled camera basis before angle reads.

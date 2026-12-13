@@ -28,7 +28,11 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/" .. repo .. "/" .. r
 
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
 
-## Compatibility (v1.7.71)
+## Compatibility (v1.7.72)
+
+- v1.7.72: Lazy game-module resolution (no synchronous startup requires),
+  identity-8 restore after identity-2 attempts, no blocking Enum wait.
+- v1.7.71: Solara fixes — module requires retry at identity 2, silent-hook
 
 - v1.7.71: Solara fixes — module requires retry at identity 2, silent-hook
   retry window 5 min, Gui ESP topbar-inset double-count removed.

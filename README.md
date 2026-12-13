@@ -28,7 +28,12 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/" .. repo .. "/" .. r
 
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
 
-## Compatibility (v1.7.75)
+## Compatibility (v1.7.76)
+
+- v1.7.76: Aimbot uses KiciaHook's rotation write (metatable SetRotation
+  via coroutine.wrap, verified write-back); skin builds use
+  _CreateViewModel first with identity-2 Destroy/Equip.
+- v1.7.75: Skin engine initializes lazily on first SKINS-tab open (no
 
 - v1.7.75: Skin engine initializes lazily on first SKINS-tab open (no
   forced game-module loads at startup); aimbot controller require retries

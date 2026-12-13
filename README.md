@@ -28,7 +28,11 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/" .. repo .. "/" .. r
 
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
 
-## Compatibility (v1.7.68)
+## Compatibility (v1.7.69)
+
+- v1.7.69: Pure-Gui ESP fallback when Drawing is unavailable (Solara),
+  plus multi-identity retry in the skin apply path.
+- v1.7.68: Solara overlay hardening — probe-based Drawing resolution,
 
 - v1.7.68: Solara overlay hardening — probe-based Drawing resolution,
   fault-isolated ESP object setup, UPDATES Diagnostics card + self-test.

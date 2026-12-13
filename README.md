@@ -28,7 +28,11 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/" .. repo .. "/" .. r
 
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
 
-## Compatibility (v1.7.79)
+## Compatibility (v1.7.80)
+
+- v1.7.80: Aimbot fallback re-apply is rotation-only (no position snap);
+  aim math normalizes stretch-scaled camera basis before angle reads.
+- v1.7.79: Camera-freeze fix — aimbot fallback re-apply now expires after
 
 - v1.7.79: Camera-freeze fix — aimbot fallback re-apply now expires after
   60ms and clears when aimbot is off; skin errors shown in sidebar.

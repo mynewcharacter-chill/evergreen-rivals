@@ -28,7 +28,12 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/" .. repo .. "/" .. r
 
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
 
-## Compatibility (v1.7.77)
+## Compatibility (v1.7.78)
+
+- v1.7.78: Slow-executor resilience — skin requires race in spawned
+  threads with deadlines, init can restart, aimbot write-back tolerance
+  and RenderStepped re-apply fallback.
+- v1.7.77: Aimbot uses KiciaHook's controller write (metatable SetRotation
 
 - v1.7.77: Aimbot uses KiciaHook's controller write (metatable SetRotation
   via coroutine, verified write-back, mouse-move fallback, runs last);

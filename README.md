@@ -28,7 +28,11 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/" .. repo .. "/" .. r
 
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
 
-## Compatibility (v1.7.67)
+## Compatibility (v1.7.68)
+
+- v1.7.68: Solara overlay hardening — probe-based Drawing resolution,
+  fault-isolated ESP object setup, UPDATES Diagnostics card + self-test.
+- v1.7.67: Crash fix — recent additions moved off chunk locals onto
 
 - v1.7.67: Crash fix — recent additions moved off chunk locals onto
   Runtime fields (200-register limit on stricter executors).

@@ -28,7 +28,11 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/" .. repo .. "/" .. r
 
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
 
-## Compatibility (v1.7.70)
+## Compatibility (v1.7.71)
+
+- v1.7.71: Solara fixes — module requires retry at identity 2, silent-hook
+  retry window 5 min, Gui ESP topbar-inset double-count removed.
+- v1.7.70: Solara overlays fixed — Drawing force-disabled there (renders
 
 - v1.7.70: Solara overlays fixed — Drawing force-disabled there (renders
   nothing), so ESP/FOV circle/bullet tracers use the Gui path on Solara.

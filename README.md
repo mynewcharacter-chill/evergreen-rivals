@@ -28,7 +28,11 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/" .. repo .. "/" .. r
 
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
 
-## Compatibility (v1.7.78)
+## Compatibility (v1.7.79)
+
+- v1.7.79: Camera-freeze fix — aimbot fallback re-apply now expires after
+  60ms and clears when aimbot is off; skin errors shown in sidebar.
+- v1.7.78: Slow-executor resilience — skin requires race in spawned
 
 - v1.7.78: Slow-executor resilience — skin requires race in spawned
   threads with deadlines, init can restart, aimbot write-back tolerance

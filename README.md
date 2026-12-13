@@ -28,7 +28,11 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/" .. repo .. "/" .. r
 
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
 
-## Compatibility (v1.7.69)
+## Compatibility (v1.7.70)
+
+- v1.7.70: Solara overlays fixed — Drawing force-disabled there (renders
+  nothing), so ESP/FOV circle/bullet tracers use the Gui path on Solara.
+- v1.7.69: Pure-Gui ESP fallback when Drawing is unavailable (Solara),
 
 - v1.7.69: Pure-Gui ESP fallback when Drawing is unavailable (Solara),
   plus multi-identity retry in the skin apply path.

@@ -28,7 +28,11 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/" .. repo .. "/" .. r
 
 Open the menu with **Right Ctrl**. Default panic key is **F11**.
 
-## Compatibility (v1.7.73)
+## Compatibility (v1.7.74)
+
+- v1.7.74: Skin init unblocked — async enum builder, long catalog retry,
+  lazy FighterController re-resolution for weapon detection.
+- v1.7.73: Gui skeleton inset leftover removed; skin init requires game
 
 - v1.7.73: Gui skeleton inset leftover removed; skin init requires game
   modules at identity 2 with retries (Solara load failures).
